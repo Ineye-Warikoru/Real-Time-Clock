@@ -1,0 +1,59 @@
+@font-face {
+    font-family: digital_7, Arial, sans-serif;
+    src: url('./Fonts/digital_7/digital-7.ttf');
+    src: url('./Fonts/digital_7/digital-7\ \(italic\).ttf') format('embedded-opentype'),
+         url('./Fonts/digital_7/digital-7\ \(mono\).ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: linear-gradient(to right, #DD01FF, #7F00FF);
+}
+
+.header h1{
+    font-size: 60px;
+    font-family: 'Roboto';
+    font-weight: 1000;
+    color: white;
+}
+
+div.DisplayTimer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    gap: 60px;
+}
+
+.Clocks{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.Clock{
+    background-color: white;
+    padding: 30px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 5px;
+}
+
+.Clock h1{
+    font-size: 120px;
+}
+
+.Colon h2{
+    font-size: 60px;
+    font-weight: 1200;
+    color: white;
+    font-family: 'digital_7';
+}
